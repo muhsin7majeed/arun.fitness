@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "quote": "Add a genuine client testimonial here. A useful testimonial describes the coaching experience, consistency and what changed for the client.",
+    "name": "Client name",
+    "role": "Designation / industry",
+    "approved": false
+  },
+  {
+    "id": 2,
+    "quote": "Add another approved client testimonial. Keep the wording authentic and obtain permission before publishing names or company details.",
+    "name": "Client name",
+    "role": "Designation / industry",
+    "approved": false
+  },
+  {
+    "id": 3,
+    "quote": "A third testimonial can highlight your professionalism, personalisation or ability to work around a demanding schedule.",
+    "name": "Client name",
+    "role": "Designation / industry",
+    "approved": false
+  }
+]
