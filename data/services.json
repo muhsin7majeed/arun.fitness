@@ -1,0 +1,56 @@
+[
+  {
+    "number": "01",
+    "title": "One-to-one personal training",
+    "description": "Individual coaching with sessions shaped around your goals, training history and schedule.",
+    "tags": [
+      "Individual coaching",
+      "Goal-led programming"
+    ]
+  },
+  {
+    "number": "02",
+    "title": "Strength & conditioning",
+    "description": "Build strength, improve physical capacity and develop a more capable, resilient body.",
+    "tags": [
+      "Strength",
+      "Conditioning"
+    ]
+  },
+  {
+    "number": "03",
+    "title": "Body composition goals",
+    "description": "A structured training approach to support changes in body composition, with progress reviewed over time.",
+    "tags": [
+      "Structured training",
+      "Progress tracking"
+    ]
+  },
+  {
+    "number": "04",
+    "title": "Mobility & movement",
+    "description": "Work on movement quality, mobility and exercise technique as part of a balanced training programme.",
+    "tags": [
+      "Movement quality",
+      "Technique"
+    ]
+  },
+  {
+    "number": "05",
+    "title": "Home & residential training",
+    "description": "Personal training at suitable home or residential gym facilities, subject to location and availability.",
+    "tags": [
+      "Home visits",
+      "Residential gyms"
+    ]
+  },
+  {
+    "number": "06",
+    "title": "Private gym training",
+    "description": "One-to-one coaching in a suitable private fitness facility, based on your preferences and arrangements.",
+    "tags": [
+      "Private facilities",
+      "Personalised sessions"
+    ]
+  }
+]
