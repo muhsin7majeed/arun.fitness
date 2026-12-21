@@ -1,0 +1,20 @@
+{
+  "name": "John Doe",
+  "brandLine": "Personal Training & Performance",
+  "location": "Bengaluru, India",
+  "eyebrow": "PERSONAL TRAINING • BENGALURU",
+  "headline": "BUILT FOR MORE.",
+  "subheadline": "Fitness coaching designed around your life.",
+  "description": "Personalised one-to-one fitness coaching for people who take their strength, health and performance seriously.",
+  "intro": "A considered, individual approach to training — built around your goals, your schedule and your starting point.",
+  "about": "I'm John Doe, a fitness consultant and personal trainer based in Bengaluru. I work with individuals who value a structured, personalised approach to fitness. Every programme starts with understanding the person: their goals, experience, lifestyle and available time. From there, training is planned, coached and refined as progress develops.",
+  "clientExperience": "My client experience includes senior professionals and business leaders from the technology and business communities, including people working at NVIDIA, Google, Amazon and Flipkart. These are individual client relationships, not corporate endorsements or partnerships.",
+  "contact": {
+    "whatsappNumber": "",
+    "email": "",
+    "instagram": "",
+    "linkedin": ""
+  },
+  "cta": "REQUEST A CONSULTATION",
+  "footerLine": "Train with intent. Progress with purpose."
+}
